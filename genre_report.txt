@@ -1,0 +1,106 @@
+                   precision    recall  f1-score   support
+
+          Ahidous       0.73      0.53      0.62        15
+           Ahwach       0.85      0.73      0.79        15
+             Aita       0.71      0.80      0.75        15
+     AuDidgeridoo       0.67      0.93      0.78        15
+           AuHaka       0.91      0.67      0.77        15
+          AwDabke       0.38      0.40      0.39        15
+       AwKhaleeji       0.25      0.07      0.11        15
+            AwPop       0.27      0.27      0.27        15
+        Cabikutsi       0.45      0.60      0.51        15
+          ChGuqin       0.37      0.87      0.52        15
+     ChPekinopera       0.64      0.60      0.62        15
+          CuRumba       0.29      0.33      0.31        15
+          CuSalsa       0.13      0.13      0.13        15
+      CuSoncubano       0.31      0.33      0.32        15
+          EaBenga       0.38      0.80      0.51        15
+         EaTaarab       0.69      0.60      0.64        15
+         EgBaladi       0.45      0.60      0.51        15
+           EuAlps       0.68      0.87      0.76        15
+             Funk       0.47      0.60      0.53        15
+          Hassani       0.56      0.33      0.42        15
+       Inbollypop       0.47      0.47      0.47        15
+         Inghazal       0.92      0.73      0.81        15
+  Insemiclassical       0.29      0.13      0.18        15
+           Insufi       0.24      0.33      0.28        15
+        IrBandari       0.78      0.47      0.58        15
+         MaChaabi       0.68      1.00      0.81        15
+        MaChgouri       0.36      0.27      0.31        15
+MaDakkamarrakchia       0.50      0.60      0.55        15
+          MaGnawa       1.00      1.00      1.00        15
+          OldCpop       0.30      0.40      0.34        15
+          Reggada       0.62      0.53      0.57        15
+              RnB       0.45      0.33      0.38        15
+Taktouka_Jabaliya       0.41      0.47      0.44        15
+         amapiano       0.79      0.73      0.76        15
+        andalussi       0.63      0.80      0.71        15
+          bachata       0.26      0.53      0.35        15
+     balkan_brass       0.26      0.33      0.29        15
+            banda       0.36      0.33      0.34        15
+            blues       0.31      0.27      0.29        15
+         carnatic       0.33      0.40      0.36        15
+         city_pop       0.86      0.40      0.55        15
+        classical       0.52      0.80      0.63        15
+  classical_tarab       0.57      0.27      0.36        15
+          country       0.27      0.53      0.36        15
+           cumbia       0.36      0.27      0.31        15
+          dangdut       0.20      0.33      0.25        15
+            disco       0.20      0.27      0.23        15
+              edm       0.22      0.13      0.17        15
+  egyptian_shaabi       0.56      0.33      0.42        15
+             enka       0.32      0.40      0.35        15
+            forro       0.42      0.53      0.47        15
+          gamelan       0.59      0.67      0.62        15
+            gugak       0.78      0.47      0.58        15
+            gypsy       0.33      0.13      0.19        15
+           hiphop       0.64      0.60      0.62        15
+      irclassical       0.94      1.00      0.97        15
+           issawa       0.75      0.80      0.77        15
+             jazz       0.50      0.53      0.52        15
+           joropo       0.67      0.80      0.73        15
+             jpop       0.50      0.67      0.57        15
+             kpop       0.38      0.33      0.36        15
+           kwaito       0.41      0.60      0.49        15
+             lofi       0.53      0.67      0.59        15
+        luk_thung       0.10      0.07      0.08        15
+          makossa       0.54      0.47      0.50        15
+          malhoun       0.78      0.47      0.58        15
+         mariachi       0.07      0.07      0.07        15
+         mbaqanga       0.44      0.27      0.33        15
+            mbube       0.50      0.33      0.40        15
+         merengue       0.47      0.47      0.47        15
+            metal       0.58      0.93      0.72        15
+            minyo       0.33      0.47      0.39        15
+          norteno       0.38      0.60      0.46        15
+           nrfolk       0.47      0.53      0.50        15
+      nrsamicjoik       0.55      0.40      0.46        15
+              pop       0.38      0.60      0.46        15
+    prbombayplena       0.50      0.27      0.35        15
+              rai       1.00      0.93      0.97        15
+              rap       0.82      0.93      0.88        15
+           reggae       0.54      0.47      0.50        15
+             rock       0.50      0.47      0.48        15
+            samba       0.55      0.40      0.46        15
+        sertanejo       0.53      0.53      0.53        15
+      slavic_folk       0.36      0.33      0.34        15
+      son_jarocho       0.57      0.53      0.55        15
+          soukous       0.31      0.27      0.29        15
+            tango       0.50      0.47      0.48        15
+       turbo_folk       0.29      0.13      0.18        15
+turkish_classical       0.62      0.33      0.43        15
+     turkish_folk       0.50      0.47      0.48        15
+      waafrobeats       0.40      0.27      0.32        15
+          wagriot       0.33      0.20      0.25        15
+       wahighlife       0.28      0.33      0.30        15
+           wajuju       0.71      0.33      0.45        15
+         wambalax       0.71      0.33      0.45        15
+      wawassoulou       0.38      0.33      0.36        15
+        wechanson       0.00      0.00      0.00        15
+           wefado       0.19      0.20      0.19        15
+       weflamenco       0.55      0.40      0.46        15
+          weopera       1.00      0.33      0.50        15
+
+         accuracy                           0.48      1500
+        macro avg       0.49      0.48      0.47      1500
+     weighted avg       0.49      0.48      0.47      1500
